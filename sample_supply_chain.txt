@@ -1,0 +1,10 @@
+00:00 | Supply chain operations connect procurement, warehousing, fulfillment and transportation.
+00:30 | Order fulfillment rate is shipped orders divided by placed orders. Cancelled orders remain in the denominator.
+01:00 | On-time delivery rate measures deliveries completed by the promised date among delivered orders.
+01:40 | A low delivery SLA can result from dispatch delays, carrier delays or unrealistic promised dates.
+02:10 | Reorder points combine demand during replenishment lead time with safety stock. When inventory falls below the reorder point, investigate replenishment.
+02:45 | A stockout means available inventory is zero. Track stockout frequency at the SKU and warehouse level.
+03:15 | Supplier OTIF means on time in full: the purchase order arrived by the due date and the complete quantity was received.
+03:55 | Supplier performance should compare closed purchase orders, because open orders may not yet be due.
+04:30 | Shipping cost per shipment equals total freight expense divided by shipped orders.
+05:10 | Compare cost and service level together to avoid choosing the cheapest carrier at the expense of delivery performance.

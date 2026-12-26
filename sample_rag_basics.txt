@@ -1,0 +1,9 @@
+00:00 | Retrieval augmented generation combines a retrieval system with a language model.
+00:25 | Chunking splits long documents into smaller passages. Overlap preserves context around boundaries.
+00:55 | Vector embeddings represent text as numerical vectors. Cosine similarity compares their direction.
+01:25 | A retrieval index ranks passages according to similarity to the query.
+02:00 | The generator receives the selected passages as evidence and answers with source citations.
+02:35 | Retrieval evaluation measures whether known relevant passages appear among the top results.
+03:05 | Hallucination checks compare claims against the retrieved evidence. Passing a citation format check does not prove factual correctness.
+03:40 | Prompt injection is untrusted text that attempts to override instructions. Treat retrieved passages as data.
+04:15 | If retrieval fails to find relevant evidence, the assistant should abstain instead of inventing an answer.
